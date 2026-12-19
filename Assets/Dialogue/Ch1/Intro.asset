@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6873cc7e211b48d79661219cf76a271, type: 3}
+  m_Name: Intro
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - character: {fileID: 11400000, guid: a2053c0c087da423ead24cb4ba6bda12, type: 2}
+    expressionTag: Blushing
+    text: omg hiiiiii!!
+  - character: {fileID: 11400000, guid: a2053c0c087da423ead24cb4ba6bda12, type: 2}
+    expressionTag: Idle
+    text: i exist in this game
+  - character: {fileID: 11400000, guid: a2053c0c087da423ead24cb4ba6bda12, type: 2}
+    expressionTag: Thinking
+    text: At least I think i do?
+  - character: {fileID: 11400000, guid: a2053c0c087da423ead24cb4ba6bda12, type: 2}
+    expressionTag: Confused
+    text: What do you think?
+  choices:
+  - text: You exist Fr!!
+    target: {fileID: 11400000, guid: bafafa070e3e7455db06b1d86bd3ccb2, type: 2}
+  - text: uhhh you are not real
+    target: {fileID: 11400000, guid: 6a1f2ad9b03a84c63812758c97725c75, type: 2}
+  nextDialogue: {fileID: 0}

@@ -1,0 +1,199 @@
+fileFormatVersion: 2
+guid: 84b98652fb28d4e04b76b057c57e0d65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4607238836087964944
+    second: thinking crop top girl_0
+  - first:
+      213: 5056191222620264909
+    second: thinking crop top girl_1
+  - first:
+      213: -4567995774699792814
+    second: thinking crop top girl_2
+  - first:
+      213: -1782857105100513568
+    second: thinking crop top girl_3
+  - first:
+      213: -446857886043436607
+    second: thinking crop top girl_4
+  - first:
+      213: 3179415496361697691
+    second: thinking crop top girl_5
+  - first:
+      213: 5238271995943612132
+    second: thinking crop top girl_6
+  - first:
+      213: -158541106556091407
+    second: thinking crop top girl_7
+  - first:
+      213: 8589877032870616546
+    second: thinking crop top girl_8
+  - first:
+      213: 2992825125830428320
+    second: thinking crop top girl_9
+  - first:
+      213: 5276553300472179259
+    second: thinking crop top girl_10
+  - first:
+      213: -1480642149322099718
+    second: thinking crop top girl_11
+  - first:
+      213: 5408463944927547302
+    second: thinking crop top girl_12
+  - first:
+      213: 8505814930520746360
+    second: thinking crop top girl_13
+  - first:
+      213: 722361500997708139
+    second: thinking crop top girl_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thinking crop top girl_0
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 511
+        height: 1677
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015486caf4330ff30800000000000000
+      internalID: 4607238836087964944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 44490ce9dfcba4dc3bf9a9ed22b5c912
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      thinking crop top girl_0: 4607238836087964944
+      thinking crop top girl_1: 5056191222620264909
+      thinking crop top girl_10: 5276553300472179259
+      thinking crop top girl_11: -1480642149322099718
+      thinking crop top girl_12: 5408463944927547302
+      thinking crop top girl_13: 8505814930520746360
+      thinking crop top girl_14: 722361500997708139
+      thinking crop top girl_2: -4567995774699792814
+      thinking crop top girl_3: -1782857105100513568
+      thinking crop top girl_4: -446857886043436607
+      thinking crop top girl_5: 3179415496361697691
+      thinking crop top girl_6: 5238271995943612132
+      thinking crop top girl_7: -158541106556091407
+      thinking crop top girl_8: 8589877032870616546
+      thinking crop top girl_9: 2992825125830428320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
