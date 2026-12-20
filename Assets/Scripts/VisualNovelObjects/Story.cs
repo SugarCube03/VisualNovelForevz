@@ -4,20 +4,12 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "NewStory", menuName = "VisualNovel/Story")]
 public class Story : ScriptableObject
 {
-    [SerializeField] private Dialogue startingDialogue;
     [SerializeField] private List<Dialogue> dialogues = new List<Dialogue>();
 
-    public void SetStartingDialogue(Dialogue startingDialogue) 
-    {
-        this.startingDialogue = startingDialogue;
-    }
-    public void SetDialogues(List<Dialogue> dialogues) 
-    { 
-        this.dialogues = dialogues;
-    }
     public Dialogue GetStartingDialogue()
     {
-        return startingDialogue;
+        if (dialogues.Count == 0) return null;
+        return dialogues[0];
     }
 
     public List<Dialogue> GetDialogues()
@@ -25,9 +17,8 @@ public class Story : ScriptableObject
         return dialogues;
     }
 
-    public void Setup(Dialogue startingDialogue, List<Dialogue> dialogues)
+    public void SetDialogues(List<Dialogue> dialogues)
     {
-        this.startingDialogue = startingDialogue;
         this.dialogues = dialogues;
     }
 }

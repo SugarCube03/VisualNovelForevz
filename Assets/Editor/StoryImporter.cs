@@ -6,7 +6,8 @@ using UnityEngine;
 
 public class StoryImporter  //ai assisted in the helper functions and editor functions
 {
-    private const string OutputFolder = "Assets/Dialogues/Generated";
+    private const string StoryFolder = "Assets/Stories";
+    private const string DialoguesFolder = "Assets/Dialogues/Imported";
 
     [MenuItem("VisualNovel/Import Story")]
     public static void Import()
@@ -93,14 +94,14 @@ public class StoryImporter  //ai assisted in the helper functions and editor fun
     // every scene gets an empty Dialogue first so goesto links have something to point at
     private static Dictionary<string, Dialogue> CreateEmptyDialogues(IEnumerable<string> sceneNames)
     {
-        Directory.CreateDirectory(OutputFolder);
+        Directory.CreateDirectory(DialoguesFolder);
 
         Dictionary<string, Dialogue> dialogues =
             new Dictionary<string, Dialogue>(StringComparer.OrdinalIgnoreCase);
 
         foreach (string sceneName in sceneNames)
         {
-            dialogues[sceneName] = GetOrCreate<Dialogue>($"{OutputFolder}/{sceneName}.asset");
+            dialogues[sceneName] = GetOrCreate<Dialogue>($"{DialoguesFolder}/{sceneName}.asset");
         }
 
         return dialogues;
@@ -188,22 +189,20 @@ public class StoryImporter  //ai assisted in the helper functions and editor fun
 
     private static void CreateStory(Dictionary<string, Dialogue> dialogues, List<string> sceneOrder)
     {
-        Story story = GetOrCreate<Story>($"{OutputFolder}/Story.asset");
+        Story story = GetOrCreate<Story>($"{StoryFolder}/Story.asset");
 
         List<Dialogue> ordered = new List<Dialogue>();
         foreach (string sceneName in sceneOrder)
         {
             ordered.Add(dialogues[sceneName]);
         }
-
-        story.SetStartingDialogue(ordered[0]);
         story.SetDialogues(ordered);
         EditorUtility.SetDirty(story);
     }
 
     private static void SaveAssets()
     {
-        foreach (string guid in AssetDatabase.FindAssets("t:Dialogue", new[] { OutputFolder }))
+        foreach (string guid in AssetDatabase.FindAssets("t:Dialogue", new[] { DialoguesFolder }))
         {
             string assetPath = AssetDatabase.GUIDToAssetPath(guid);
             EditorUtility.SetDirty(AssetDatabase.LoadAssetAtPath<Dialogue>(assetPath));

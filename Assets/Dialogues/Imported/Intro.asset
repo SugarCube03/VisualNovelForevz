@@ -24,9 +24,9 @@ MonoBehaviour:
     text: What are you thinking
   choices:
   - text: Be Rude
-    target: {fileID: 11400000, guid: e233a4f9e343d4da28711d17e3538755, type: 2}
+    target: {fileID: 11400000, guid: 16c5cc61208be4126a70802fa0470f74, type: 2}
   - text: Nice Choice
-    target: {fileID: 11400000, guid: fa8f92be85eee460e8b9b423a7186832, type: 2}
+    target: {fileID: 11400000, guid: 2565b9f5f2e4f47ce942ecb119dfea56, type: 2}
   - text: Secret Third option
-    target: {fileID: 11400000, guid: ad2f593cd1ae542bab0d98dcb818fa03, type: 2}
+    target: {fileID: 11400000, guid: 597c76dce672b4e408048423b5e00697, type: 2}
   nextDialogue: {fileID: 0}

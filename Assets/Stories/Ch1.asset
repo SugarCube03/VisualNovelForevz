@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e34966b70a954e9c9d24199e3d93215, type: 3}
+  m_Name: Ch1
+  m_EditorClassIdentifier: Assembly-CSharp::Story
+  dialogues:
+  - {fileID: 11400000, guid: da4dce00675d546ab92d4ef71ece3e23, type: 2}
+  - {fileID: 11400000, guid: bafafa070e3e7455db06b1d86bd3ccb2, type: 2}
+  - {fileID: 11400000, guid: 6a1f2ad9b03a84c63812758c97725c75, type: 2}

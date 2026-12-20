@@ -1789,6 +1789,10 @@ PrefabInstance:
       value: DialogueManager
       objectReference: {fileID: 0}
     - target: {fileID: 3511532059402577272, guid: 1200674193de24b5587b7bfd393d4459, type: 3}
+      propertyPath: story
+      value: 
+      objectReference: {fileID: 11400000, guid: b313c859c00954f3ca4a47a32537684b, type: 2}
+    - target: {fileID: 3511532059402577272, guid: 1200674193de24b5587b7bfd393d4459, type: 3}
       propertyPath: nameText
       value: 
       objectReference: {fileID: 96309241}

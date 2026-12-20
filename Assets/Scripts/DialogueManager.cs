@@ -9,7 +9,7 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private TMP_Text nameText;
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private ChoicePanel choicePanel;
-    [SerializeField] private Dialogue startingDialogue;
+    [SerializeField] private Story story;
 
     private Dialogue currentDialogue;
     private int index;
@@ -19,12 +19,12 @@ public class DialogueManager : MonoBehaviour
     void Start()
     {
         choicePanel.gameObject.SetActive(false);
-        StartDialogue(startingDialogue);
+        StartDialogue(story.GetStartingDialogue());
     }
 
-    public void OnAdvance()
+    public void OnAdvance(InputValue value)
     {
-        if ( waitingForChoice || ended) return;
+        if (!value.isPressed || waitingForChoice || ended) return;
 
         NextLine();
     }
@@ -47,7 +47,6 @@ public class DialogueManager : MonoBehaviour
 
         currentDialogue = dialogue;
         index = 0;
-
 
         if (currentDialogue.GetLines().Count == 0)
         {
