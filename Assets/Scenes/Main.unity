@@ -464,8 +464,8 @@ MonoBehaviour:
     m_FadeDuration: 0.1
   m_SpriteState:
     m_HighlightedSprite: {fileID: 8562972624109611495, guid: 9866e57190c474423acc80fb6c28ea94, type: 3}
-    m_PressedSprite: {fileID: -5079627005365376402, guid: f10cae0f656764df0bc686fc8f6de7c8, type: 3}
-    m_SelectedSprite: {fileID: -5079627005365376402, guid: f10cae0f656764df0bc686fc8f6de7c8, type: 3}
+    m_PressedSprite: {fileID: -3704550045773489954, guid: 476a19136dc78481cb1a94c2218ce38c, type: 3}
+    m_SelectedSprite: {fileID: -3704550045773489954, guid: 476a19136dc78481cb1a94c2218ce38c, type: 3}
     m_DisabledSprite: {fileID: -4799381077258831573, guid: 7e05dee167cf04c1ea7a80428373b30a, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
@@ -734,8 +734,8 @@ MonoBehaviour:
     m_FadeDuration: 0.1
   m_SpriteState:
     m_HighlightedSprite: {fileID: 8562972624109611495, guid: 9866e57190c474423acc80fb6c28ea94, type: 3}
-    m_PressedSprite: {fileID: -5079627005365376402, guid: f10cae0f656764df0bc686fc8f6de7c8, type: 3}
-    m_SelectedSprite: {fileID: -5079627005365376402, guid: f10cae0f656764df0bc686fc8f6de7c8, type: 3}
+    m_PressedSprite: {fileID: -3704550045773489954, guid: 476a19136dc78481cb1a94c2218ce38c, type: 3}
+    m_SelectedSprite: {fileID: -3704550045773489954, guid: 476a19136dc78481cb1a94c2218ce38c, type: 3}
     m_DisabledSprite: {fileID: -4799381077258831573, guid: 7e05dee167cf04c1ea7a80428373b30a, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
@@ -1544,8 +1544,8 @@ MonoBehaviour:
     m_FadeDuration: 0.1
   m_SpriteState:
     m_HighlightedSprite: {fileID: 8562972624109611495, guid: 9866e57190c474423acc80fb6c28ea94, type: 3}
-    m_PressedSprite: {fileID: -5079627005365376402, guid: f10cae0f656764df0bc686fc8f6de7c8, type: 3}
-    m_SelectedSprite: {fileID: -5079627005365376402, guid: f10cae0f656764df0bc686fc8f6de7c8, type: 3}
+    m_PressedSprite: {fileID: -3704550045773489954, guid: 476a19136dc78481cb1a94c2218ce38c, type: 3}
+    m_SelectedSprite: {fileID: -3704550045773489954, guid: 476a19136dc78481cb1a94c2218ce38c, type: 3}
     m_DisabledSprite: {fileID: -4799381077258831573, guid: 7e05dee167cf04c1ea7a80428373b30a, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
